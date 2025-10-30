@@ -1,8 +1,11 @@
 {
-  "name": "windows-command-line-mcp-server",
+  "name": "@iflow-mcp/windows-command-line-mcp-server",
   "version": "0.3.0",
   "description": "A secure Model Context Protocol server for Windows command-line interactions",
   "main": "dist/index.js",
+  "bin": {
+    "windows-command-line-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",

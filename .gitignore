@@ -81,3 +81,34 @@ $RECYCLE.BIN/
 # Lock files (uncomment if you don't want to track these)
 # package-lock.json
 # yarn.lock
+level.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
